@@ -1,1 +1,41 @@
-/* add all items from grading group 3 and 4. Search for items in group 5 that refer to css f.e. z index */ 
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 20px;
+  background-color: #461212;
+  color: #333;
+}
+
+h1 {
+  color: #2c3e50;
+}
+
+p {
+  margin-bottom: 1em;
+}
+
+ul {
+  list-style-type: disc;
+  margin-left: 20px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+  display: block;
+  margin: 10px auto;
+}
+
+.toilet-img {
+  width: 400px;
+  max-width: 100%;
+  height: auto;
+}
+
+footer {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 0.9em;
+  color: #555;
+}
